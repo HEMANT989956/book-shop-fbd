@@ -1,0 +1,233 @@
+/* Basic reset and global styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 4px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn-primary {
+  background: #8C4A3B; /* deep warm brown */
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #7a3f33;
+}
+
+.btn-secondary {
+  background: #ffffff;
+  color: #8C4A3B;
+  border: 2px solid #8C4A3B;
+}
+
+.btn-secondary:hover {
+  background: #8C4A3B;
+  color: #fff;
+}
+
+.btn-outline {
+  background: none;
+  color: #8C4A3B;
+  border: 2px solid #8C4A3B;
+}
+
+.btn-outline:hover {
+  background: #8C4A3B;
+  color: #fff;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  color: #fff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('hero-bg.jpg') center/cover no-repeat;
+}
+
+.hero-content h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-img {
+  display: none; /* optional if using background image */
+}
+
+/* Subscribe section */
+.subscribe-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 4rem 2rem;
+  gap: 2rem;
+}
+
+.subscribe-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.subscribe-content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.subscribe-content p {
+  margin-bottom: 1.5rem;
+}
+
+.subscribe-img {
+  flex: 1;
+  max-width: 400px;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Stats bar */
+.stats-bar {
+  background: #284b3d; /* dark green */
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.stats-bar .stat h3 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.stats-bar .stat p {
+  font-size: 0.9rem;
+}
+
+/* Services section */
+.services {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-intro {
+  max-width: 600px;
+  margin: 0.5rem auto 2rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+.service-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 2rem;
+  flex: 1 1 300px;
+  max-width: 350px;
+  text-align: left;
+  position: relative;
+}
+
+.card-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #8C4A3B;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.card h3 {
+  margin-top: 1.5rem;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Gallery section */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  padding: 2rem 2rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Footer */
+.footer {
+  background: #f5f5f5;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+  .subscribe-section {
+    flex-direction: column;
+  }
+  .card {
+    max-width: none;
+  }
+
+  .servic{
+    margin: auto;
+  }
+}
